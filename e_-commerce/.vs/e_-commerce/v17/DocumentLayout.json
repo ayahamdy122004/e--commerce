@@ -1,0 +1,399 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\controllers\\categoryscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:controllers\\categoryscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repositoryclass\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repositoryclass\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repository\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repository\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repository\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repository\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repositoryclass\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repositoryclass\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repositoryclass\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repositoryclass\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repositoryclass\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repositoryclass\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repository\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repository\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\repository\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:repository\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\migrations\\20260504083320_e-commmerce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:migrations\\20260504083320_e-commmerce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|c:\\users\\aya\\onedrive\\desktop\\mvc\\e_-commerce\\models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E3B0FD-7067-44FD-A713-62208EB2B1C7}|e_-commerce.csproj|solutionrelative:models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\unitofwork\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "unitofwork\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\unitofwork\\IUnitOfWork.cs",
+              "RelativeToolTip": "unitofwork\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:36:16.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:36:35.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:35:42.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:20:39.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:58:44.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:20:12.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:58:25.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:42:01.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategorysController.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\CategorysController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategorysController.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\CategorysController.cs",
+              "RelativeToolTip": "Controllers\\CategorysController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:18:17.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAFoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:19:15.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\unitofwork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "unitofwork\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\unitofwork\\UnitOfWork.cs",
+              "RelativeToolTip": "unitofwork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:36:17.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryClass\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\CategoryRepository.cs",
+              "RelativeToolTip": "RepositoryClass\\CategoryRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:56:48.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICategory.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\ICategory.cs",
+              "RelativeDocumentMoniker": "repository\\ICategory.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\ICategory.cs",
+              "RelativeToolTip": "repository\\ICategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:52:00.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryClass\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\CustomerRepository.cs",
+              "RelativeToolTip": "RepositoryClass\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:56:48.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryClass\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\OrderRepository.cs",
+              "RelativeToolTip": "RepositoryClass\\OrderRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:56:48.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:38:48.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryClass\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\RepositoryClass\\ProductRepository.cs",
+              "RelativeToolTip": "RepositoryClass\\ProductRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:56:47.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICustomer.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\ICustomer.cs",
+              "RelativeDocumentMoniker": "repository\\ICustomer.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\ICustomer.cs",
+              "RelativeToolTip": "repository\\ICustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:52:00.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IOrder.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\IOrder.cs",
+              "RelativeDocumentMoniker": "repository\\IOrder.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\IOrder.cs",
+              "RelativeToolTip": "repository\\IOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:52:00.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IProduct.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\IProduct.cs",
+              "RelativeDocumentMoniker": "repository\\IProduct.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\repository\\IProduct.cs",
+              "RelativeToolTip": "repository\\IProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:51:59.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260504083320_e-commmerce.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Migrations\\20260504083320_e-commmerce.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260504083320_e-commmerce.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Migrations\\20260504083320_e-commmerce.cs",
+              "RelativeToolTip": "Migrations\\20260504083320_e-commmerce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:33:20.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Model.cs",
+              "RelativeDocumentMoniker": "Models\\Model.cs",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\Models\\Model.cs",
+              "RelativeToolTip": "Models\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T08:59:32.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\aya\\OneDrive\\Desktop\\MVC\\e_-commerce\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-03T09:09:45.227Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
