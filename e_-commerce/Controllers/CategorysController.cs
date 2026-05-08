@@ -55,7 +55,7 @@ namespace e__commerce.Controllers
         //public async Task<IActionResult>
         //    UpdateCategoryPatch([FromBody] JsonPatchDocument<Category> category, [FromRoute] int id)
         //{
-        //    var c = await _db.Categories.SingleOrDefaultAsync(x => x.Id == id);
+        //    var c = await contes.Categories.SingleOrDefaultAsync(x => x.Id == id);
         //    if (c == null)
         //    {
         //        return NotFound($"Category Id {id} not exists ");
@@ -64,7 +64,12 @@ namespace e__commerce.Controllers
         //    await _db.SaveChangesAsync();
         //    return Ok(c);
         //}
-
+        [HttpGet]
+        public async Task<IActionResult> UpdateCategoryPatch()
+        {
+            
+            return Ok("test");
+        }
         [HttpDelete("{id}")]
         public async Task<IActionResult> RemoveCategory(int id)
         {
